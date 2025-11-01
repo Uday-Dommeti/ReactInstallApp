@@ -1,0 +1,41 @@
+.navul{
+    list-style: none;
+    padding: 0px;
+    
+    display: flex;
+}
+.navul li{
+    color: cadetblue;
+    
+    margin: 10px 20px;
+    padding: 10px;
+    border: 1px solid;
+    border-radius: 5px;
+}
+#dcourse{
+    background-color: black;
+    color: cadetblue;
+    border: 0px;
+}
+.nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: auto;
+    background-color: black;
+}
+#searchTerm{
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid;
+    color: cadetblue;
+    background-color: black;
+    margin: 5px;
+}
+.nav button{
+    padding: 10px;
+    border: 1px solid;
+    border-radius: 5px;
+    color: cadetblue;
+    background-color: black;
+}

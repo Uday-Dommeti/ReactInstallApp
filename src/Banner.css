@@ -1,0 +1,18 @@
+.db{
+    display: flex;
+    justify-content: center;
+}
+.db img{
+    width: 500px;
+}
+.db ul{
+    display: flex;
+    flex-direction: column;
+}
+.db li{
+    border: 1px solid cadetblue;
+    padding: 10px;
+    list-style: none;
+    border-radius: 5px;
+    margin: 10px;
+}
